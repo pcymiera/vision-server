@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+.vscode/
+readings_log.txt
+Halftoning/
+Histogram/
+Image Enhancement Freq Domain/
+Neighborhood/
+Project (PicTwist)/
+Segmentation/
+Student_Image_Enhancement_in_Spatial_Domain_Arithmetic/
+TaskArithmetic/
+installation_opencv-python/
+detector.py
+health_detector.py
+sentry_pump.py
